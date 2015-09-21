@@ -20,6 +20,7 @@ Targets
   - `configs/am335x_gp_evm_defconfig` (SPL, SPL_DISABLE_OF_CONTROL, NAND, SPI_FLASH, OF_CONTROL, RSA, DEFAULT_DEVICE_TREE="am335x-evm")
 
 Config
+
     // implicit assumptions:
     NOR_BOOT xor SPL
     
